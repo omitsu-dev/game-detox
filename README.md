@@ -57,3 +57,7 @@ ipconfig /flushdns
 ## License
 
 MIT
+
+## Support
+
+If this helped you, you can support the project via [GitHub Sponsors](https://github.com/sponsors/omitsu-dev). Thank you!
